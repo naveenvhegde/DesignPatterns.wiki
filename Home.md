@@ -1,53 +1,10 @@
-Welcome to the DesignPatterns wiki!
-from telegram.ext import Updater, CommandHandler, MessageHandler, Filters
-import logging
-import os
-from flask import Flask, jsonify
-
-app = Flask(__name__)
-
-# Enable logging
-logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
-                    level=logging.INFO)
-
-logger = logging.getLogger(__name__)
-
-
-chat_id = # put your chat ID here
-
-
-@app.route("/sendtext", methods=["GET"])
-def send_message(bot, update):
-    bot.sendMessage(chat_id=chat_id, text="Testing API call")
-    return jsonify(result={"status": 200})
-    
-def error(bot, update, error):
-    logger.warn('Update "%s" caused error "%s"' % (update, error))
-    
-
-def main():
-    # Create the EventHandler and pass it your bot's token.
-    updater = Updater(os.environ["API_TOKEN"])
-
-    # Get the dispatcher to register handlers
-    dp = updater.dispatcher
-
-    # log all errors
-    dp.add_error_handler(error)
-
-    # Start the Bot
-    updater.start_polling()
-    
-    app.run(
-        host="0.0.0.0",
-        port=5000
-    )
-
-    # Run the bot until the you presses Ctrl-C or the process receives SIGINT,
-    # SIGTERM or SIGABRT. This should be used most of the time, since
-    # start_polling() is non-blocking and will stop the bot gracefully.
-    updater.idle()
-
-
-if __name__ == '__main__':
-    main()
+http://www.lazada.com/career-description/?id=37359
+https://career.loreal.com/TBScareers/JobDetailHeadOffice?jobId=26386&source=Indeed
+https://jobs.lever.co/grab/4dda4f23-71ee-408a-95f5-df6f03c59475\
+https://www.google.com/about/careers/jobs?src=Online/Job%20Board/indeed&utm_source=indeed&utm_medium=jobaggr&utm_campaign=freeaggr#!t=jo&jid=/google/interaction-designer-singapore-183470023&
+http://startupjobs.asia/job/21546-graphic-designer-design-kashmi-singapore
+http://sg.startupjobs.asia/sg/job/21309-designer-executive-design-trumps-mediacomms-pte-ltd-singapore
+http://sg.startupjobs.asia/sg/job/21348-multimedia-graphic-designer---design-figs-inc-pte-ltd-singapore
+http://sg.startupjobs.asia/sg/job/20123-marketing-graphic-designer-design-moneysmart-singapore
+http://sg.startupjobs.asia/sg/job/19211-junior-graphic-designer-design-trakomatic-pte-ltd-singapore
+http://sg.startupjobs.asia/sg/job/19506-visual-designer--fintech-industry--design-matchmove-pay-pte-ltd-singapore
